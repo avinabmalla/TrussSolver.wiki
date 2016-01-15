@@ -1,7 +1,8 @@
 TrussSolver is an open source Android app for the analysis of statically determinate or indeterminate plane trusses using the Finite Element Method.
 
+![Screenshot](https://github.com/avinabmalla/TrussSolver/blob/master/Screenshots/2.png)
 
-Key Features
+##Key Features
 * Build truss geometry by specifying node co-ordinates, and add members graphically.
 * Assign Hinged and Roller(Horizontal/Vertical) supports.
 * Add loads to any node, at any angle.
@@ -12,4 +13,4 @@ Key Features
 * Save and open created trusses.
 * Supports multi-touch gestures (Pinch zoom). 
 
-The scientific calculator input dialog uses EvalEx to evaluate expressions.
+The scientific calculator input dialog uses [EvalEx](https://github.com/uklimaschewski/EvalEx) to evaluate expressions.
